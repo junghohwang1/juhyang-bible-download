@@ -1,9 +1,9 @@
 {
   "app": {
-    "versionCode": 28,
-    "versionName": "1.9.8",
-    "url": "https://github.com/junghohwang1/juhyang-bible-download/releases/download/v1.9.8/juhyangbible.apk",
-    "notes": "처음 설치하면 개역개정으로 열립니다(이미 쓰던 분은 보던 역본 그대로). 바이블헬퍼 0.10 에서 낭독 · 찬송가를 화면을 꺼도 끝까지 받을 수 있습니다."
+    "versionCode": 29,
+    "versionName": "1.9.9",
+    "url": "https://github.com/junghohwang1/juhyang-bible-download/releases/download/v1.9.9/juhyangbible.apk",
+    "notes": "찬송가에서 악보가 없는 곡을 열면 바이블헬퍼 0.11 이 그 곡 악보를 받아 바로 보여 줍니다(가사 위 「악보 받기」로 다시 받기). 찬송가 ‹ › 넘김 버튼은 길게 눌러 위아래로 옮길 수 있습니다. 주보는 사진을 넣으면 읽은 순서를 바로 보여 주고, 공유받은 주보는 미리 보고 「받기」를 눌러야 들어옵니다."
   },
   "kyodoc": {
     "version": 0,
